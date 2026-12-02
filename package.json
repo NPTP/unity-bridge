@@ -14,5 +14,7 @@
     "url": "https://github.com/NPTP/unity-bridge.git"
   },
   "documentationUrl": "https://github.com/NPTP/unity-bridge#readme",
+  "license": "MIT",
+  "licensesUrl": "https://github.com/NPTP/unity-bridge/blob/main/LICENSE.md",
   "hideInEditor": false
 }

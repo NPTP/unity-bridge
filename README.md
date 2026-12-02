@@ -388,3 +388,9 @@ com.nptp.unity-bridge/
     check.py                   offline compile check
     wake.py                    focus the Editor without the bridge
 ```
+
+---
+
+## License
+
+MIT. See [LICENSE.md](LICENSE.md).
