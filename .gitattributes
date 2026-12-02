@@ -1,0 +1,6 @@
+* text=auto
+
+# Shell and Python entry points must keep LF to run on macOS and Linux; cmd shims want CRLF.
+Cli~/ub text eol=lf
+*.py text eol=lf
+*.cmd text eol=crlf

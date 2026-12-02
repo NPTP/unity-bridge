@@ -1,0 +1,11 @@
+# Python bytecode, if anything ever runs the CLI with bytecode writing on.
+__pycache__/
+*.pyc
+
+# Editor and OS clutter.
+.idea/
+.vs/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db

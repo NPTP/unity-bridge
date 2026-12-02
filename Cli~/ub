@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+# POSIX shim for the Unity Bridge client.
+exec python3 "$(dirname "$0")/ub.py" "$@"

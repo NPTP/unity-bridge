@@ -1,0 +1,18 @@
+{
+  "name": "com.nptp.unity-bridge",
+  "displayName": "Unity Bridge",
+  "version": "0.1.0",
+  "unity": "2020.3",
+  "dependencies": {
+    "com.unity.test-framework": "1.1.33"
+  },
+  "description": "Drives the Unity Editor from outside the Editor. Exposes a local, loopback-only JSON command server so a CLI or MCP client can inspect and modify scenes, assets, prefabs, components, run arbitrary C#, read the console, drive Play mode and run tests. Built for Unity 2020 and 2021, which have no first-party CLI or MCP integration.",
+  "keywords": [ "cli", "mcp", "automation", "editor", "tooling" ],
+  "author": { "name": "Apogee" },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/NPTP/unity-bridge.git"
+  },
+  "documentationUrl": "https://github.com/NPTP/unity-bridge#readme",
+  "hideInEditor": false
+}
